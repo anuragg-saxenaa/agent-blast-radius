@@ -1,0 +1,40 @@
+{
+  "name": "agent-blast-radius",
+  "version": "0.1.0",
+  "description": "CLI guardrails to constrain AI coding agent blast radius by scope, budget, rollback, and cascade-breaker checks.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "agent-blast-radius": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "lint": "tsc --noEmit -p tsconfig.json"
+  },
+  "keywords": [
+    "ai",
+    "guardrails",
+    "git",
+    "cli",
+    "safety"
+  ],
+  "author": "Anurag Saxenaa",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "commander": "^14.0.1",
+    "fast-glob": "^3.3.3",
+    "minimatch": "^10.0.3",
+    "simple-git": "^3.30.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}
